@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1e6b4f">
+<title>Ibarra Technologies — Client Apps</title>
+<style>
+  :root{
+    --green:#1e6b4f; --green-d:#155039; --bg:#f4f6f5;
+    --ink:#1c2422; --muted:#5f6b67; --line:#dfe5e2;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.5;}
+  header{background:var(--green); color:#fff; padding:28px 20px; text-align:center;}
+  header h1{margin:0; font-size:24px; font-weight:800;}
+  header p{margin:6px 0 0; opacity:.9; font-size:15px;}
+  .wrap{max-width:720px; margin:0 auto; padding:24px 18px 60px;}
+  .intro{color:var(--muted); font-size:15px; margin:0 0 20px; text-align:center;}
+
+  /* ===== CLIENT LINKS: add or edit cards inside this list ===== */
+  .apps{list-style:none; padding:0; margin:0; display:grid; gap:14px;}
+  .app{background:#fff; border:1px solid var(--line); border-radius:16px;
+    padding:18px 20px; text-decoration:none; color:inherit; display:flex;
+    align-items:center; gap:16px; box-shadow:0 1px 4px rgba(0,0,0,.05);
+    transition:transform .12s ease, box-shadow .12s ease;}
+  .app:hover{transform:translateY(-2px); box-shadow:0 4px 14px rgba(0,0,0,.10); border-color:var(--green);}
+  .app .icon{font-size:30px; width:52px; height:52px; flex:none; border-radius:12px;
+    background:#eaf5ef; display:flex; align-items:center; justify-content:center;}
+  .app .txt h2{margin:0; font-size:18px;}
+  .app .txt p{margin:2px 0 0; color:var(--muted); font-size:14px;}
+  .app .arrow{margin-left:auto; color:var(--green); font-size:22px; font-weight:700;}
+  /* ===== END CLIENT LINKS ===== */
+
+  footer{text-align:center; color:var(--muted); font-size:13px; margin-top:34px;}
+  footer a{color:var(--green); text-decoration:none;}
+</style>
+</head>
+<body>
+<header>
+  <h1>Ibarra Technologies</h1>
+  <p>Client Tools &amp; Apps</p>
+</header>
+
+<div class="wrap">
+  <p class="intro">Select a client tool below.</p>
+
+  <!-- ============================================================
+       CLIENT LIST — To add a new client, copy one <li>…</li> block
+       below, paste it, and change 3 things:
+         1) href="folder-name/"   → the client's folder
+         2) the <h2> name
+         3) the <p> description  (and the emoji icon if you want)
+       ============================================================ -->
+  <ul class="apps">
+
+    <li>
+      <a class="app" href="rolo-paint/">
+        <div class="icon">🎨</div>
+        <div class="txt">
+          <h2>Rolo Paint Design</h2>
+          <p>Quick estimate calculator</p>
+        </div>
+        <div class="arrow">→</div>
+      </a>
+    </li>
+
+    <!-- EXAMPLE — copy a block like this for each new client:
+    <li>
+      <a class="app" href="client-two/">
+        <div class="icon">🧰</div>
+        <div class="txt">
+          <h2>Client Two Name</h2>
+          <p>Short description of their tool</p>
+        </div>
+        <div class="arrow">→</div>
+      </a>
+    </li>
+    -->
+
+  </ul>
+  <!-- ===================== END CLIENT LIST ===================== -->
+
+  <footer>
+    &copy; 2026 Ibarra Technologies &middot;
+    <a href="https://ibarratechnologies.com">ibarratechnologies.com</a>
+  </footer>
+</div>
+</body>
+</html>
